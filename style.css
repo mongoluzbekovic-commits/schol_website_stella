@@ -1,0 +1,185 @@
+/* База */
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    font-family: system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+    color: #ffffff;
+    background-image: linear-gradient(to bottom, transparent 50%, rgba(0,0,0,0.6)),
+    url("https://images.unsplash.com/photo-1524995997946-a1c2e315a42f");
+    background-size: cover;
+    background-position: center;
+}
+
+
+/* Видеофон */
+#bgvideo {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 50%;
+  object-fit: cover;
+  z-index: -2;
+}
+
+
+/* Затемнение для читаемости */
+#overlay {
+  position: fixed;
+  top: 0; left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(34, 26, 38, 0.55);
+  z-index: -1;
+}
+
+/* Контейнер */
+#page {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+/* Шапка */
+header {
+  text-align: center;
+  padding: 24px 0;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 44px;
+  letter-spacing: 1px;
+}
+
+header p {
+  margin: 10px 0 16px;
+  opacity: 0.9;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+nav a {
+  text-decoration: none;
+  color: #fff;
+  padding: 10px 14px;
+  border: 1px solid rgba(255,255,255,0.25);
+  border-radius: 14px;
+  background: rgba(255,255,255,0.08);
+}
+
+nav a:hover {
+  background: linear-gradient(135deg, #2dd4bf, #60a5fa);
+  color: #062018;
+}
+
+
+/* Секции */
+section {
+  margin: 28px 0;
+}
+
+h2 {
+  text-align: center;
+  margin: 0 0 16px;
+  font-size: 28px;
+}
+
+/* Ряды через flexbox */
+.row {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+/* Карточки */
+.card {
+  width: 340px;
+  background: rgba(255,255,255,0.10);
+  border: 1px solid rgba(255,255,255,0.18);
+  border-radius: 18px;
+  padding: 16px;
+  backdrop-filter: blur(6px);
+}
+
+.card h3 {
+  margin-top: 0;
+}
+
+.card ul {
+  margin: 10px 0 0;
+  padding-left: 18px;
+}
+
+.center {
+  text-align: center;
+}
+
+img {
+  width: 100%;
+  height: 210px;
+  object-fit: cover;
+  border-radius: 14px;
+  border: 1px solid rgba(255,255,255,0.16);
+}
+
+/* Форма */
+label {
+  display: block;
+  margin-top: 10px;
+  margin-bottom: 6px;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 10px;
+  border-radius: 12px;
+  border: none;
+  outline: none;
+}
+
+.buttons {
+  display: flex;
+  gap: 10px;
+  margin-top: 12px;
+  flex-wrap: wrap;
+}
+
+/* Кнопки */
+.btn {
+  display: inline-block;
+  padding: 10px 14px;
+  border-radius: 14px;
+  border: none;
+  cursor: pointer;
+  background: #2dd4bf;
+  color: #062018;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.btn:hover {
+  filter: brightness(1.05);
+}
+
+.btn2 {
+  background: rgba(255,255,255,0.18);
+  color: #fff;
+  border: 1px solid rgba(255,255,255,0.25);
+}
+
+/* Футер */
+footer {
+  text-align: center;
+  padding: 18px 0 8px;
+  opacity: 0.9;
+}
+
+
